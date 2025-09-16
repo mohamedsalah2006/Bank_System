@@ -1,0 +1,14 @@
+# Build results
+bin/
+obj/
+x64/
+*.exe
+*.dll
+
+# Visual Studio files
+.vs/
+*.user
+*.suo
+
+# Logs
+*.log
