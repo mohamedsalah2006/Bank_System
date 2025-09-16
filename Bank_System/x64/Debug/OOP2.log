@@ -1,0 +1,34 @@
+﻿  OOP2.cpp
+C:\Users\Ka\source\repos\OOP2\OOP2\Util.h(131,10): warning C4244: '=': conversion from 'double' to 'int', possible loss of data
+  (compiling source file 'OOP2.cpp')
+  
+C:\Users\Ka\source\repos\OOP2\OOP2\Util.h(247,18): warning C4244: 'initializing': conversion from 'double' to 'int', possible loss of data
+  (compiling source file 'OOP2.cpp')
+  
+C:\Users\Ka\source\repos\OOP2\OOP2\Util.h(248,19): warning C4244: 'initializing': conversion from 'double' to 'int', possible loss of data
+  (compiling source file 'OOP2.cpp')
+  
+C:\Users\Ka\source\repos\OOP2\OOP2\clsString.h(42,27): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'OOP2.cpp')
+  
+C:\Users\Ka\source\repos\OOP2\OOP2\clsString.h(99,24): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'OOP2.cpp')
+  
+C:\Users\Ka\source\repos\OOP2\OOP2\clsString.h(134,14): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'OOP2.cpp')
+  
+C:\Users\Ka\source\repos\OOP2\OOP2\cls_Bank_Users.h(286,14): warning C4091: 'static ': ignored on left of 'cls_Bank_Users::EnPermission' when no variable is declared
+  (compiling source file 'OOP2.cpp')
+  
+C:\Users\Ka\source\repos\OOP2\OOP2\clsScreen_Header.h(20,19): warning C4091: '': ignored on left of 'cls_Bank_Users::EnPermission' when no variable is declared
+  (compiling source file 'OOP2.cpp')
+  
+C:\Users\Ka\source\repos\OOP2\OOP2\clsClients_List_Screen.h(48,33): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'OOP2.cpp')
+  
+C:\Users\Ka\source\repos\OOP2\OOP2\cls_Total_Balance_Screen.h(37,39): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'OOP2.cpp')
+  
+C:\Users\Ka\source\repos\OOP2\OOP2\clsBank_Client.h(300,1): warning C4715: 'clsBank_Client::Save_Client': not all control paths return a value
+C:\Users\Ka\source\repos\OOP2\OOP2\cls_Bank_Users.h(271,1): warning C4715: 'cls_Bank_Users::Save_User': not all control paths return a value
+  OOP2.vcxproj -> C:\Users\Ka\source\repos\OOP2\x64\Debug\OOP2.exe
